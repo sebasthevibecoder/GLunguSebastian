@@ -1,7 +1,7 @@
 import express from "express";
 import type { Request, Response } from "express";
 import cors from "cors";
-import type { Product } from "./types.js";
+import type { Product } from "../../Lungutienda-frontend/src/types.js";
 
 const app = express();
 const PORT = 3000;
